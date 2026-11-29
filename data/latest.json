@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T12:05:46.964139+09:00",
-  "generated_at_display": "2026-11-28 12:05 KST",
+  "generated_at": "2026-11-29T10:52:42.923613+09:00",
+  "generated_at_display": "2026-11-29 10:52 KST",
   "exchange_rate": {
-    "current_rate": 1343.530029296875,
+    "current_rate": 1333.9000244140625,
     "source": "Yahoo Finance",
-    "change_pct": 0.04,
+    "change_pct": -0.72,
     "history_labels": [
       "12월",
       "1월",
@@ -31,16 +31,16 @@
       1377.11,
       1350.5,
       1324.52,
-      1333.0
+      1333.9
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The New York Times",
-      "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1h6S2owdkRyNUYtZjlkb2xrSTdIeGVhMUZQQWM3NFpCa2JvZE1VQ1JGUjVWSWFYNk5ZZmVURV9meERmNGdJNFJvNTB6ZzhtNU9jOHhvME1fS3ZHU1lCeXpBa3NpUndiZm5HVWhMOW9vRzZrNER1NUFlSTd6Ymo1YzduVU5ONlJRTk10Smt5eTZyR1U?oc=5"
+      "source": "The Christian Science Monitor",
+      "title": "A realignment of US politics? What Democrats’ midterm blowout really means. - The Christian Science Monitor",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWU5pY3h4dDZLUktDNmdjM2FUOUZBcURpVTFGRjhuYm9WV1NiTTFDT25OcnRLNTZLczhuaWFuSnRneFpzNThIeDdLZ2llR0c4eDYybVgzbEVpblE3cGZDemNVQ0ZsSHFHYVc2SmZaSk8yemx6ejdBS1UwZ2M2NEVzZVd6LTBZX2lMX2RlTG5GT3AwQQ?oc=5"
     },
     {
       "category": "ECONOMY",
@@ -52,9 +52,9 @@
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Holland & Knight",
-      "title": "5 Things to Know About Environmental Policy After the Midterms - Holland & Knight",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkNoNEdjQ3Z3NjhsODZrVDdXZWNlakxJdG9DMmhaOFJYRmdxZTdMT21RemVfZzBoY0p3aFV1ZjJlbjlGS2tpVE1PZzhTUUY1LTFPMzBnT0otUjR0Wlh6cVk4QmZBeTJRcmNpT21Fay1HNVd3bXQ3T2xSZ002aF9YTXVEaVRvdk9tOFdtUDhJdzN6Z1NkM0pWbTVmaGdkNmlKb0lCd3FiY1NFaHQ0VmlvU3lKREMwYUh5?oc=5"
+      "source": "The Jerusalem Post",
+      "title": "US Army detonation of 4,500 kg. lead-azide in Iowa had near-zero environmental impact, EPA claims - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16VlJvc3VMY2NQbVo3WUFaRUdoMTVIS3F4eHZ3SEd3N3ZaVnZKZjI2UFRVTUNjTE91VHFQMkpNQ2d5VURFd3BXemVMRlBmeGJfd2VqMWFXOWxrUnptQ0dvQ0RGR09tT0Z2d3o2S0pQYk9fdDVwR2c?oc=5"
     }
   ],
   "hr_trends": [
