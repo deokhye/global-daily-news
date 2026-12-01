@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-11-30T11:27:24.177851+09:00",
-  "generated_at_display": "2026-11-30 11:27 KST",
+  "generated_at": "2026-12-01T18:44:01.262951+09:00",
+  "generated_at_display": "2026-12-01 18:44 KST",
   "exchange_rate": {
-    "current_rate": 1336.47998046875,
+    "current_rate": 1325.5400390625,
     "source": "Yahoo Finance",
-    "change_pct": -0.52,
+    "change_pct": -0.45,
     "history_labels": [
-      "12월",
       "1월",
       "2월",
       "3월",
@@ -17,10 +16,10 @@
       "8월",
       "9월",
       "10월",
-      "11월"
+      "11월",
+      "12월"
     ],
     "history_values": [
-      1437.91,
       1449.7,
       1432.32,
       1516.13,
@@ -31,30 +30,31 @@
       1377.11,
       1350.5,
       1324.52,
-      1336.48
+      1332.11,
+      1325.54
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The Christian Science Monitor",
-      "title": "A realignment of US politics? What Democrats’ midterm blowout really means. - The Christian Science Monitor",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWU5pY3h4dDZLUktDNmdjM2FUOUZBcURpVTFGRjhuYm9WV1NiTTFDT25OcnRLNTZLczhuaWFuSnRneFpzNThIeDdLZ2llR0c4eDYybVgzbEVpblE3cGZDemNVQ0ZsSHFHYVc2SmZaSk8yemx6ejdBS1UwZ2M2NEVzZVd6LTBZX2lMX2RlTG5GT3AwQQ?oc=5"
+      "source": "PBS",
+      "title": "Trump administration issues new warning to U.S. companies about risks in China - PBS",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "Reuters",
-      "title": "US economy roars ahead in third quarter, inflation remains high in October - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalBrRjhRWHdhRDduMzduLU1kN1lGVFpzNFllX0RzdjJXMjdtajRZS1l1dms2MFJFbkhJQmx3Qzgydi1nTTJnQ1JPLUtoa1R5LWZjWjItUXJhXzhoZG51NU9ENzVBQjVSZWFpdHlqbV9PSkVncWtjUlptdXhjd0ZKRXZ6d2Y1dw?oc=5"
+      "source": "UBS",
+      "title": "Can the US economy withstand higher interest rates? - UBS",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazhQOXZ2alVMcFNpdWJ0NDAzOXdrNUl4ZVhoZm1ablBDeE9EZ25JYmkzN19MU2dBT0lqN2hQTTVKeW05bGVndjNYRXhoUkhsWHZmd0xfcmd4MEtlTWRVQUpEcVVYVEFqa1BFZEVmdXhOMUFlSlZhdFRMbnZTUFVuRkhFOG5fWEFDUGQzc2xB?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "The Washington Post",
-      "title": "Top official admits ‘wrong decisions’ and ‘deaths’ will result from wildfire shake-up - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQekpPZ09fakV4MVNZNTZLczUzRDRPdE1YcUFEX0R6Y2RLeDFyenM1aWs1dHd3Rl9RZ2FNbl9rM3JfTGp5TXFBMUdHMktNM1VwSnVOUGFyYXh3NXYyNXZpdFFUTGp3ZllDdzBQZ2wzd2dQaW93VVc0X1cyanl2MDBaQm1ZX3BZZTg0aEY5dDItMEEteWJQQkQxVkpDcU5WSmV3YlpzbFdNZDZjcXpfb2VBOGR4LVNrWVdhUWtKLWdYX0xETUVBNEFHeUtXRlo1Zw?oc=5"
+      "source": "Foreign Policy in Focus",
+      "title": "Can a U.S. Climate Program Revitalize Europe’s Just Transition? - Foreign Policy in Focus",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzNJRktYOGpRejZOTTFaaXJTd1ZrZUgxM3JpUnMxOFoyRkZvNWNpQTlXeVI0NUtlaFNZaC16d3BTX3l5ZzY2SDhFNkFfMmpPSGRmSnd4cm9hcW00dUtBUExYOHFReEhoZGlINWxGcF9nTXl4cXdXYlNhdjBQTXhsYUc1UWU?oc=5"
     }
   ],
   "hr_trends": [
