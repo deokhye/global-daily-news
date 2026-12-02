@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T18:44:01.262951+09:00",
-  "generated_at_display": "2026-12-01 18:44 KST",
+  "generated_at": "2026-12-03T01:34:43.401901+09:00",
+  "generated_at_display": "2026-12-03 01:34 KST",
   "exchange_rate": {
-    "current_rate": 1325.5400390625,
+    "current_rate": 1325.699951171875,
     "source": "Yahoo Finance",
-    "change_pct": -0.45,
+    "change_pct": 0.13,
     "history_labels": [
       "1월",
       "2월",
@@ -30,17 +30,17 @@
       1377.11,
       1350.5,
       1324.52,
-      1332.11,
-      1325.54
+      1331.47,
+      1325.7
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "PBS",
-      "title": "Trump administration issues new warning to U.S. companies about risks in China - PBS",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2ZVVUd4LUtDRVBFV2J1N3MxVU9lX0tNVXFJcnBQM2lNZ1R2NFFvOUIxZS1zSnVhck92V25qQWY1dm1LSl8wLWFROTcxVlpXa2I2Nnc1LUtlZnIzMUdRYV9SaWs1RFU5NmxfdGJqSm50Q1Bpams3blF0MVNfdi1rUzdIV3BFY3QyYW84bmdIXzlsemhMa1dQNTBsc0REc2ZGVkR4ZGkxTzR0MndQb0FITHF0NnBfd9IBuwFBVV95cUxQaVJzNlktZUNYZW1paEpQOFduUFBicXBlUm1lVFlQSDI1MU1uWWpZbDVBdjFpZ3hibkFmandNNjFhQndUVDZHUGM5bjEyQ3ZIVU1pZ0RBRTNZZThyS2V0TFVnZEdRUy1CYk15MTQ3RnVFSEhnb0hmWUtrN3M5QlZSS1BGZEUzdDRtSi1WdVAxYi14R280c01NZGRZTnFKOWhTODNjMTkydDFjTnZkcWRucFk3TUJlSWR3VEhz?oc=5"
+      "source": "Al Jazeera",
+      "title": "US House passes bill to force further Epstein file releases - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1BrbUFhaFRoRkJISkRRQ3hsVkdPR0JDTll2SDQxWWtkTnoxaVVKMkdPRFI3aGI2b25HOGNiLW0yZnJ2ZlZ4dTFfam9ONlhfQ2lyVWdLUl9GX1JicDQydVFnYTAybVM4dXBydlV5bXdrQWNNdm52TkYwR0lKS1E1NzVXVVVkX2dQVXBHejRKRGFxTzFPT2toNVNjclJWb1hPX0HSAacBQVVfeXFMT29PbVhtMXVINHVCYWFIMFJIeU9MdmdINktoeWtPVkRvcXdHdmVxS3JRQWlqUXFTWUtiWG9WM0xWMFlYT1JtaTZjd2huYnFkRFhYQnBFeHFsclpFNWFhd3N1M2pTb18zN3oyUXhlalZrMnc1SnFPUjAtNmJuTWFlNlFCM0pkS2JQM0xPVXRPR21LbGkyTVpvY2Fwb3BqaWNiRFRHTWZMb2M?oc=5"
     },
     {
       "category": "ECONOMY",
@@ -52,18 +52,18 @@
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Foreign Policy in Focus",
-      "title": "Can a U.S. Climate Program Revitalize Europe’s Just Transition? - Foreign Policy in Focus",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzNJRktYOGpRejZOTTFaaXJTd1ZrZUgxM3JpUnMxOFoyRkZvNWNpQTlXeVI0NUtlaFNZaC16d3BTX3l5ZzY2SDhFNkFfMmpPSGRmSnd4cm9hcW00dUtBUExYOHFReEhoZGlINWxGcF9nTXl4cXdXYlNhdjBQTXhsYUc1UWU?oc=5"
+      "source": "USRESIST NEWS",
+      "title": "The United Nations Annual Climate Change Meeting Fails to Deliver Meaningful Results (Environment Policy Brief # 174) - USRESIST NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM3lhREt2ejAyR2hla0s2cU1xUUlMZ2JVXzZncnpKNG1xQkRrVFhjSWlYM3FZRlBnc2E0YkRoakVzOFpBSVhBaHdESU5GQUhJSWpxRDJ4amN0ZmJuQmc4VXg4akpKTTVzd2FlUnZNYTQ4OURLaUJ1OVdNcHM3cldIMFg1UFQ0d1MwamRLanZYemk1NnNqYkkwazAzeDJyeDFhdHR1ckNPV1JJZ1NNXzlxaUc5UjZrWlVIeVVaME1KUUF5bkpuTk5QVGU0UlQxemE0RHdscWhFcUlMTHZiTWtVUVZSeG80eHRfQkE?oc=5"
     }
   ],
   "hr_trends": [
     {
       "tag": "지역 노동시장",
       "color": "teal",
-      "title": "Tennessee Unemployment R…",
-      "desc": "Tennessee Unemployment Rate Falls to Two-Year Low of 3.4%",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTJvaDcxRW5aaGVwOWR5WEh6WVlWWFRKbUdwV2Z4MERMWkx4cEMwTC1pb1FmY1ktT2tOSFFTaUxYYjJmY2xWYzgyY0hINFRyQWxqYURsT1Q1VHpPTGVBNHc4bm9xYWVMYkkzOXlEQzVwb09Ib0s4dWpMZHp2eDJiN055UXZzUi1PMjM5bURMTEdnSTZHZlUyR09WTW9rTDJzLVFWZFByeDREdGpQRFpNM2kxcmx2ZFRqWGNKZHNnQy0?oc=5"
+      "title": "Tennessee Maintains Low…",
+      "desc": "Tennessee Maintains Low 3.4% Unemployment Rate",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFA3NDRBNFNweFVmTUZGUUhhMG14RnVyWG8yVHBSZTZvemRiYkY2YXhnTm45OUg2YVh1bDNsOUNVVHRPYmx0ZTd3S1E5SkhmSkhja0w2anFsOERCUWFOdXBaNFBlMk9KUGoteDF0em1UdmlUcTAxeHNGQ3Fhcm9OWkpLTzUyQlJ2bWFVbDQ3NUlTWXpfTWppeGkxd2hJZTFmSWtHdjh3eU4yVm5LRDI2cGQ3cw?oc=5"
     }
   ],
   "country_profile": {
