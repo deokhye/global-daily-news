@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T05:51:41.635576+09:00",
-  "generated_at_display": "2026-12-04 05:51 KST",
+  "generated_at": "2026-12-04T19:31:22.758728+09:00",
+  "generated_at_display": "2026-12-04 19:31 KST",
   "exchange_rate": {
-    "current_rate": 1318.449951171875,
+    "current_rate": 1322.31005859375,
     "source": "Yahoo Finance",
-    "change_pct": -0.68,
+    "change_pct": -0.25,
     "history_labels": [
       "1월",
       "2월",
@@ -31,16 +31,16 @@
       1350.5,
       1324.52,
       1331.47,
-      1318.45
+      1322.31
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "California State University, Long Beach",
-      "title": "“A Post-Election Review of Los Angeles, California, and US Politics.” - California State University, Long Beach",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEFoUG1uS3I4U1oxQWk2aGhvYVhVVTc2TklrYWtJRVpiY2NhUDFhajJpUURfWnZKc1FvdTNFLUhNc1BVMU9yWTJNY3BKRU1xRURVNjRfbVlpeUR1NkVPcjVKLTBIakpUTnoxUjk2RTRqQUFldXFCcUhxazEyYllnb3NTLWhSMzVtWXRrN2E4ZTczLV9qS2Q3SWJPQWpmbFpUcVluaUFTcWF3S2s4dDFjQ0N6MTFBNG8?oc=5"
+      "source": "The New York Times",
+      "title": "U.S. Tracked Alice Huang’s Contacts With China Spy Agency During Nvidia Affair - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzVyaXo0aXJLT2VuWXdDRlJIWEw1RDBlTWtxcG9RN2ZydEN0T2U5dnlCRnJXWFVKeVZ2X2JXUmpHUTQ5d0tCNHFGc0VKZHE4TFdVQXFId1k5YkRGU29pdF9VM3FES1ZDbEItTW9rQWRYQTVTakxtMG1uVnZwV1ZTRmc4XzV0MmtVX2NWYUhvWHM?oc=5"
     },
     {
       "category": "ECONOMY",
