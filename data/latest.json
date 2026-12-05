@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T19:31:22.758728+09:00",
-  "generated_at_display": "2026-12-04 19:31 KST",
+  "generated_at": "2026-12-05T11:46:25.066483+09:00",
+  "generated_at_display": "2026-12-05 11:46 KST",
   "exchange_rate": {
-    "current_rate": 1322.31005859375,
+    "current_rate": 1316.3900146484375,
     "source": "Yahoo Finance",
-    "change_pct": -0.25,
+    "change_pct": -0.69,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1322.31
+      1318.08
     ]
   },
   "headlines": [
@@ -39,15 +39,15 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The New York Times",
-      "title": "U.S. Tracked Alice Huang’s Contacts With China Spy Agency During Nvidia Affair - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzVyaXo0aXJLT2VuWXdDRlJIWEw1RDBlTWtxcG9RN2ZydEN0T2U5dnlCRnJXWFVKeVZ2X2JXUmpHUTQ5d0tCNHFGc0VKZHE4TFdVQXFId1k5YkRGU29pdF9VM3FES1ZDbEItTW9rQWRYQTVTakxtMG1uVnZwV1ZTRmc4XzV0MmtVX2NWYUhvWHM?oc=5"
+      "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "UBS",
-      "title": "Can the US economy withstand higher interest rates? - UBS",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazhQOXZ2alVMcFNpdWJ0NDAzOXdrNUl4ZVhoZm1ablBDeE9EZ25JYmkzN19MU2dBT0lqN2hQTTVKeW05bGVndjNYRXhoUkhsWHZmd0xfcmd4MEtlTWRVQUpEcVVYVEFqa1BFZEVmdXhOMUFlSlZhdFRMbnZTUFVuRkhFOG5fWEFDUGQzc2xB?oc=5"
+      "source": "Reuters",
+      "title": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
     },
     {
       "category": "ENVIRON",
