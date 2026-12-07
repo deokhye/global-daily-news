@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T11:03:58.600884+09:00",
-  "generated_at_display": "2026-12-06 11:03 KST",
+  "generated_at": "2026-12-07T11:16:13.690417+09:00",
+  "generated_at_display": "2026-12-07 11:16 KST",
   "exchange_rate": {
-    "current_rate": 1322.699951171875,
+    "current_rate": 1315.47998046875,
     "source": "Yahoo Finance",
-    "change_pct": 0.48,
+    "change_pct": -0.07,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1322.7
+      1315.48
     ]
   },
   "headlines": [
@@ -39,8 +39,8 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The New York Times",
-      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5"
+      "title": "Chuck Schumer, Senate Democratic Leader, Won’t Seek Re-Election in 2028, Ending a Nearly Half-Century Run - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSExsUXNhVEJsaXRuMms0UTg1NTh3LS1UWjdNRmo5dGxPLUpzaDZEdV9BOVhNZW14djRuYm02TWN5UUUtakFfTzZ3bHFiSE8yWUpvckZvN3VmTV81NWppUlhuWm1TMGp5dE50MmJoaVZJaWgxNm90ai0xUzZRNXc5Q2l6aEx2dw?oc=5"
     },
     {
       "category": "ECONOMY",
@@ -61,9 +61,9 @@
     {
       "tag": "지역 노동시장",
       "color": "teal",
-      "title": "Tennessee October 2026 u…",
-      "desc": "Tennessee October 2026 unemployment rate holds steady",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVS16WS1hdWI5b3dVMG1WVDlLVGtwUktTZkdjc0JMSUg0X3NPRnV3LXlxWlZIc2dPdjNULVRRRDY1bElHcFBGSEdnTkJpLWJxSkx3T0pMZ2dXZkIwb3dVLXBDNkFtRENVNlkwQzJsT2F0bGJTd0Jla2xEZC1BTjJHQ1o2UzktRlY3eE1KclpB?oc=5"
+      "title": "Tennessee Unemployment R…",
+      "desc": "Tennessee Unemployment Rate Holds Steady at 3.4% for Fourth…",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmxYTl90OFVvYVVyaHFhcmhEcFQ1X25qZ2d0QU9wZEZ5TFNVakhRaGdoZ05rVk5QS3NMdktZcVZSSEVpSDhVTTdFVVJZeGFraFRYVjNvbC1ZSkNkSjZ5SlNUc3dNdEdKNVBaVWVHRks0MnNGN2Iwa0pFUVktRlEtdEJrbFYyOUZNcUJZcjk1RFJNSVhwOUt0eGRPS3Qtd0JhU2xzT3NHeHVkUE0xQWxR?oc=5"
     }
   ],
   "country_profile": {
