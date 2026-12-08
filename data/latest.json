@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T11:16:13.690417+09:00",
-  "generated_at_display": "2026-12-07 11:16 KST",
+  "generated_at": "2026-12-08T15:59:11.586078+09:00",
+  "generated_at_display": "2026-12-08 15:59 KST",
   "exchange_rate": {
-    "current_rate": 1315.47998046875,
+    "current_rate": 1322.219970703125,
     "source": "Yahoo Finance",
-    "change_pct": -0.07,
+    "change_pct": 0.48,
     "history_labels": [
       "1월",
       "2월",
@@ -31,23 +31,23 @@
       1350.5,
       1324.52,
       1331.47,
-      1315.48
+      1322.22
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The New York Times",
-      "title": "Chuck Schumer, Senate Democratic Leader, Won’t Seek Re-Election in 2028, Ending a Nearly Half-Century Run - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSExsUXNhVEJsaXRuMms0UTg1NTh3LS1UWjdNRmo5dGxPLUpzaDZEdV9BOVhNZW14djRuYm02TWN5UUUtakFfTzZ3bHFiSE8yWUpvckZvN3VmTV81NWppUlhuWm1TMGp5dE50MmJoaVZJaWgxNm90ai0xUzZRNXc5Q2l6aEx2dw?oc=5"
+      "source": "The Guardian",
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUdOR0lpQ3h0Q01fT0p0Y0M1Zi1QZHlVaktlZEZ1RkNVX1JxTExlOHp4ZDQ0T2RWUGFWWmRCQXh6R3cxblYxc1V6R09mbEgwM1czdE1sNVV3cXYtTkxoWGM2cGVIY2RrTjJNcm1NNnlNTnp2dmVWM0dZNElJQVZ6OHJDU0E0OF92Zm9QMGhNVDcwMW5rOWRaY2F3dzRwRzIycEc3VktMeElBMG40TWEzMUpvQQ?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "NerdWallet",
-      "title": "U.S. Inflation Rate Is 3.7%: Why It Matters - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Za3phOE0tNW9aSnJBY1BuMVVxTW43ZzhnUWVqUlE0cWxLNnktQjRiZC1nR0VwVnVHaDdxRUIwRGNjMDZuVW5CVFZPV1BtUjJhSlZYV3FnTUU0V2doMzRB?oc=5"
+      "source": "PBS",
+      "title": "Fact-checking Trump's claims that there 'is no real inflation' - PBS",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdExXZmNlYzhxb19EWkxrSy1IVE92RjQ2dE5tWDJfeVduTW9WdF9aRXVpXzQ4c3BpY050cEJjRFhqeDBzTmdkVjEtbEFNZmNCQzF6eTQzZWZGNmV2aTdlQmtESVV4b3FHQldvRzh4RzN6RlNnOXFZVXVTRUREQlJaZXMzQ3pqcWNMTzg3QmkyWDBjeUJLZTlhNngxcEJwZ9IBowFBVV95cUxPc09hbjRvOWFwQmFsLVZwQ215NndrM082MkFlcEJPSVhIVFJKVk54a0dnaVVvOV83VTF5eXB5Z1E1Q2k3VFhjN1RZOTh3UHVyTXlMaXlPaVpCVVhKaWNFM1YzQ2xLem10U2FCRkV6LU9zVGlNVklMX2V2U05MWlhZb3hKbDFydmkwSGRzMTU5WEpyOG5laU1Lbkp0TDZSS0VmOGJN?oc=5"
     },
     {
       "category": "ENVIRON",
