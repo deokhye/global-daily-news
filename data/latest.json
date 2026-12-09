@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T15:59:11.586078+09:00",
-  "generated_at_display": "2026-12-08 15:59 KST",
+  "generated_at": "2026-12-09T14:19:43.460159+09:00",
+  "generated_at_display": "2026-12-09 14:19 KST",
   "exchange_rate": {
-    "current_rate": 1322.219970703125,
+    "current_rate": 1318.0799560546875,
     "source": "Yahoo Finance",
-    "change_pct": 0.48,
+    "change_pct": 0.49,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1322.22
+      1318.08
     ]
   },
   "headlines": [
@@ -39,15 +39,15 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The Guardian",
-      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSUdOR0lpQ3h0Q01fT0p0Y0M1Zi1QZHlVaktlZEZ1RkNVX1JxTExlOHp4ZDQ0T2RWUGFWWmRCQXh6R3cxblYxc1V6R09mbEgwM1czdE1sNVV3cXYtTkxoWGM2cGVIY2RrTjJNcm1NNnlNTnp2dmVWM0dZNElJQVZ6OHJDU0E0OF92Zm9QMGhNVDcwMW5rOWRaY2F3dzRwRzIycEc3VktMeElBMG40TWEzMUpvQQ?oc=5"
+      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRzRsSzVZU1BoUWpCR3NQWjhxM0JINERrWkFNdGQ3NDhIWTAxWHozdnQybGg2cG8xZjdHT1pDakh2Njg1MWZpaDZUQmVfblNXR3NzdFNpYnYxSWtra2toSmpSVkpITU9ub0xjd2pPVXg1V0FMbFhaSWNOanlDV3Z4T0hJRER1elFncVRoRDNWWUdnTWVXdFJIN2xTNS1YZVFXclY4TmhmYVZWMlVTcndidk9ZVzVYVnNGZGVNdUQ0Yld6RUpfejFBWGdPOVEyTERleEN6SlhYdjNHT0ZnQ05NZzBuNUNvWlk?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "PBS",
-      "title": "Fact-checking Trump's claims that there 'is no real inflation' - PBS",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdExXZmNlYzhxb19EWkxrSy1IVE92RjQ2dE5tWDJfeVduTW9WdF9aRXVpXzQ4c3BpY050cEJjRFhqeDBzTmdkVjEtbEFNZmNCQzF6eTQzZWZGNmV2aTdlQmtESVV4b3FHQldvRzh4RzN6RlNnOXFZVXVTRUREQlJaZXMzQ3pqcWNMTzg3QmkyWDBjeUJLZTlhNngxcEJwZ9IBowFBVV95cUxPc09hbjRvOWFwQmFsLVZwQ215NndrM082MkFlcEJPSVhIVFJKVk54a0dnaVVvOV83VTF5eXB5Z1E1Q2k3VFhjN1RZOTh3UHVyTXlMaXlPaVpCVVhKaWNFM1YzQ2xLem10U2FCRkV6LU9zVGlNVklMX2V2U05MWlhZb3hKbDFydmkwSGRzMTU5WEpyOG5laU1Lbkp0TDZSS0VmOGJN?oc=5"
+      "source": "Morningstar",
+      "title": "What to Expect from the US Fed’s Last Meeting of 2026 - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXN3Q21MczJLWGRTSE83X25zTnJKTVRCS0dsYXhOVTJFTjE0amlFR05UUTVzYjZLWV9henVEUVRQSldwNGdIMFI1SWtSanJTcGhGN1pvcWFMSjVKOVo1MG1na0NiV1kxYzc2cDVuLURJaWdkcWViN1hXa29qSlkyZXZ3YlVkNVZqa1E?oc=5"
     },
     {
       "category": "ENVIRON",
