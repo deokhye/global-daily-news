@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T14:19:43.460159+09:00",
-  "generated_at_display": "2026-12-09 14:19 KST",
+  "generated_at": "2026-12-10T18:12:32.584863+09:00",
+  "generated_at_display": "2026-12-10 18:12 KST",
   "exchange_rate": {
-    "current_rate": 1318.0799560546875,
+    "current_rate": 1320.6800537109375,
     "source": "Yahoo Finance",
-    "change_pct": 0.49,
+    "change_pct": 0.26,
     "history_labels": [
       "1월",
       "2월",
@@ -31,30 +31,30 @@
       1350.5,
       1324.52,
       1331.47,
-      1318.08
+      1320.68
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The Guardian",
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRzRsSzVZU1BoUWpCR3NQWjhxM0JINERrWkFNdGQ3NDhIWTAxWHozdnQybGg2cG8xZjdHT1pDakh2Njg1MWZpaDZUQmVfblNXR3NzdFNpYnYxSWtra2toSmpSVkpITU9ub0xjd2pPVXg1V0FMbFhaSWNOanlDV3Z4T0hJRER1elFncVRoRDNWWUdnTWVXdFJIN2xTNS1YZVFXclY4TmhmYVZWMlVTcndidk9ZVzVYVnNGZGVNdUQ0Yld6RUpfejFBWGdPOVEyTERleEN6SlhYdjNHT0ZnQ05NZzBuNUNvWlk?oc=5"
+      "source": "The New York Times",
+      "title": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0dmTDE4VkZTZ0RURUhpM3BFSjN5SlpwcnR3bFdTb2ZyZlFpdWdWNktfcnlKX1I1cWVyMVNVSGJCWWpKUzd2Rm9uX0szU0ZkaDhOQ2RHQy1RV1ItWlplSXI2TlZPaGVKTkJ0S21fenhpNWwxOXdyTFdCZXNRUU82TXNBa040NDRnM3ZQeTl0QldkZw?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "Morningstar",
-      "title": "What to Expect from the US Fed’s Last Meeting of 2026 - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXN3Q21MczJLWGRTSE83X25zTnJKTVRCS0dsYXhOVTJFTjE0amlFR05UUTVzYjZLWV9henVEUVRQSldwNGdIMFI1SWtSanJTcGhGN1pvcWFMSjVKOVo1MG1na0NiV1kxYzc2cDVuLURJaWdkcWViN1hXa29qSlkyZXZ3YlVkNVZqa1E?oc=5"
+      "source": "The Fiscal Times",
+      "title": "Fed Raises Key Rate as Battle Against Inflation Heats Up - The Fiscal Times",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2lIdkpEZ0R6WUNlaFppOFc1ME5QUHpwNWNPX3FaY0Voc2dBcGdpR0liRG9hVmdlX2J5UzZaMjgtTXRsR0gwc1kzbVdRT2otbTJNV2N0Uy1udHU5MTVtMUhGM0d0UjhVYjZKRElIUzN5c19IeDA0MUF0bWM0aTBQYWtkbW9wTVg5aHZvNEhPQWI4Nk5GZXY4?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "UNEP - UN Environment Programme",
-      "title": "Climate action - UNEP - UN Environment Programme",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HRFRkSVVVNXdnOWNaVW9Qd081cElYdzNyR3F3T2RVRjRZeWZtb3A4VzFsSFphNzRpQkdBUENfMVd2OUJhTmNaRmk1ZEFVN0V5M2NpQlNORHdRZkNIT2c?oc=5"
+      "source": "The Washington Post",
+      "title": "He wanted to ‘Make America Beautiful Again.’ Then it all went wrong. - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdld0UW1MR3ViTE16aktRZVlDM1BwemhmaG5TNjF1UXRHUjFZNktaeUxJMHVuXzVUdWhzX3JCNmlUdEthSHoxRmhpQWEtckl5bWZzQUwyMnpnWTlxWnZIb0R1SV9rOTlpUElCYXY0eFgxREN0X19mSEU3RjRzbFA0WlNicWZobDhZYVJpWU9xWGtmaHE3aVc0QW4xTDAwZmhPOHVzUW96UkFzZkN5WDZuQzZwNVFFTWlqYnhaMlZhcHVJQ0xHT1ZPVDF0MjVvVnc?oc=5"
     }
   ],
   "hr_trends": [
@@ -62,8 +62,8 @@
       "tag": "지역 노동시장",
       "color": "teal",
       "title": "Tennessee Unemployment R…",
-      "desc": "Tennessee Unemployment Rate Holds Steady at 3.4% for Fourth…",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmxYTl90OFVvYVVyaHFhcmhEcFQ1X25qZ2d0QU9wZEZ5TFNVakhRaGdoZ05rVk5QS3NMdktZcVZSSEVpSDhVTTdFVVJZeGFraFRYVjNvbC1ZSkNkSjZ5SlNUc3dNdEdKNVBaVWVHRks0MnNGN2Iwa0pFUVktRlEtdEJrbFYyOUZNcUJZcjk1RFJNSVhwOUt0eGRPS3Qtd0JhU2xzT3NHeHVkUE0xQWxR?oc=5"
+      "desc": "Tennessee Unemployment Rate Falls to Two-Year Low of 3.4%",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTJvaDcxRW5aaGVwOWR5WEh6WVlWWFRKbUdwV2Z4MERMWkx4cEMwTC1pb1FmY1ktT2tOSFFTaUxYYjJmY2xWYzgyY0hINFRyQWxqYURsT1Q1VHpPTGVBNHc4bm9xYWVMYkkzOXlEQzVwb09Ib0s4dWpMZHp2eDJiN055UXZzUi1PMjM5bURMTEdnSTZHZlUyR09WTW9rTDJzLVFWZFByeDREdGpQRFpNM2kxcmx2ZFRqWGNKZHNnQy0?oc=5"
     }
   ],
   "country_profile": {
