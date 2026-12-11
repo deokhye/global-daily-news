@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T18:12:32.584863+09:00",
-  "generated_at_display": "2026-12-10 18:12 KST",
+  "generated_at": "2026-12-11T19:46:52.253778+09:00",
+  "generated_at_display": "2026-12-11 19:46 KST",
   "exchange_rate": {
-    "current_rate": 1320.6800537109375,
+    "current_rate": 1324.5699462890625,
     "source": "Yahoo Finance",
-    "change_pct": 0.26,
+    "change_pct": 0.57,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1320.68
+      1324.57
     ]
   },
   "headlines": [
@@ -39,22 +39,22 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The New York Times",
-      "title": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0dmTDE4VkZTZ0RURUhpM3BFSjN5SlpwcnR3bFdTb2ZyZlFpdWdWNktfcnlKX1I1cWVyMVNVSGJCWWpKUzd2Rm9uX0szU0ZkaDhOQ2RHQy1RV1ItWlplSXI2TlZPaGVKTkJ0S21fenhpNWwxOXdyTFdCZXNRUU82TXNBa040NDRnM3ZQeTl0QldkZw?oc=5"
+      "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "The Fiscal Times",
-      "title": "Fed Raises Key Rate as Battle Against Inflation Heats Up - The Fiscal Times",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2lIdkpEZ0R6WUNlaFppOFc1ME5QUHpwNWNPX3FaY0Voc2dBcGdpR0liRG9hVmdlX2J5UzZaMjgtTXRsR0gwc1kzbVdRT2otbTJNV2N0Uy1udHU5MTVtMUhGM0d0UjhVYjZKRElIUzN5c19IeDA0MUF0bWM0aTBQYWtkbW9wTVg5aHZvNEhPQWI4Nk5GZXY4?oc=5"
+      "source": "The New York Times",
+      "title": "CPI Report Live Updates: Inflation Edges Down - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "The Washington Post",
-      "title": "He wanted to ‘Make America Beautiful Again.’ Then it all went wrong. - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdld0UW1MR3ViTE16aktRZVlDM1BwemhmaG5TNjF1UXRHUjFZNktaeUxJMHVuXzVUdWhzX3JCNmlUdEthSHoxRmhpQWEtckl5bWZzQUwyMnpnWTlxWnZIb0R1SV9rOTlpUElCYXY0eFgxREN0X19mSEU3RjRzbFA0WlNicWZobDhZYVJpWU9xWGtmaHE3aVc0QW4xTDAwZmhPOHVzUW96UkFzZkN5WDZuQzZwNVFFTWlqYnhaMlZhcHVJQ0xHT1ZPVDF0MjVvVnc?oc=5"
+      "source": "Holland & Knight",
+      "title": "5 Things to Know About Environmental Policy After the Midterms - Holland & Knight",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkNoNEdjQ3Z3NjhsODZrVDdXZWNlakxJdG9DMmhaOFJYRmdxZTdMT21RemVfZzBoY0p3aFV1ZjJlbjlGS2tpVE1PZzhTUUY1LTFPMzBnT0otUjR0Wlh6cVk4QmZBeTJRcmNpT21Fay1HNVd3bXQ3T2xSZ002aF9YTXVEaVRvdk9tOFdtUDhJdzN6Z1NkM0pWbTVmaGdkNmlKb0lCd3FiY1NFaHQ0VmlvU3lKREMwYUh5?oc=5"
     }
   ],
   "hr_trends": [
@@ -62,8 +62,8 @@
       "tag": "지역 노동시장",
       "color": "teal",
       "title": "Tennessee Unemployment R…",
-      "desc": "Tennessee Unemployment Rate Falls to Two-Year Low of 3.4%",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTJvaDcxRW5aaGVwOWR5WEh6WVlWWFRKbUdwV2Z4MERMWkx4cEMwTC1pb1FmY1ktT2tOSFFTaUxYYjJmY2xWYzgyY0hINFRyQWxqYURsT1Q1VHpPTGVBNHc4bm9xYWVMYkkzOXlEQzVwb09Ib0s4dWpMZHp2eDJiN055UXZzUi1PMjM5bURMTEdnSTZHZlUyR09WTW9rTDJzLVFWZFByeDREdGpQRFpNM2kxcmx2ZFRqWGNKZHNnQy0?oc=5"
+      "desc": "Tennessee Unemployment Rate Holds Steady at 3.4% for Fourth…",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmxYTl90OFVvYVVyaHFhcmhEcFQ1X25qZ2d0QU9wZEZ5TFNVakhRaGdoZ05rVk5QS3NMdktZcVZSSEVpSDhVTTdFVVJZeGFraFRYVjNvbC1ZSkNkSjZ5SlNUc3dNdEdKNVBaVWVHRks0MnNGN2Iwa0pFUVktRlEtdEJrbFYyOUZNcUJZcjk1RFJNSVhwOUt0eGRPS3Qtd0JhU2xzT3NHeHVkUE0xQWxR?oc=5"
     }
   ],
   "country_profile": {
