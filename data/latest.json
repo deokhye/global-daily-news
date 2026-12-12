@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T19:46:52.253778+09:00",
-  "generated_at_display": "2026-12-11 19:46 KST",
+  "generated_at": "2026-12-12T19:53:21.298024+09:00",
+  "generated_at_display": "2026-12-12 19:53 KST",
   "exchange_rate": {
-    "current_rate": 1324.5699462890625,
+    "current_rate": 1323.699951171875,
     "source": "Yahoo Finance",
-    "change_pct": 0.57,
+    "change_pct": -0.17,
     "history_labels": [
       "1월",
       "2월",
@@ -31,23 +31,23 @@
       1350.5,
       1324.52,
       1331.47,
-      1324.57
+      1323.7
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The New York Times",
-      "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5"
+      "source": "The Guardian",
+      "title": "Senate passes short-term spending bill to avert government shutdown – as it happened - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWs0dGFKRzNfRGZEZkVRck5EMUFvSnByYlFYQjAxUmVIeUlLS0pLWTNPdUh6MEhKS09ESVVZV0Z3QUp4V2JWZzNBalJ4Y2Y2VGtwSWNYTmJXbVNvTm05N3ozbWlEN3NWQnhYVkVzT1RlZk45NVh3NGYzV1ZPWnRMQ2k5Z3ZrMnVmdk5zMnJDT0ViMFMxMDVRcHdGSndGVFctV1VubzQ3UXgzWnpjbUpKVGptTS0?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "The New York Times",
-      "title": "CPI Report Live Updates: Inflation Edges Down - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5"
+      "source": "BBC",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94cm1GbWVRWGF6Si04Sjk1aS0wRjBZYWZLbHZKbFNQTjBGRXN0S2pmZExNN2wzdEhQdmRUWlZTT19JQkdLbER4aFA2TEhBTFJqRGNLWkdYbEdIdTg?oc=5"
     },
     {
       "category": "ENVIRON",
@@ -62,8 +62,8 @@
       "tag": "지역 노동시장",
       "color": "teal",
       "title": "Tennessee Unemployment R…",
-      "desc": "Tennessee Unemployment Rate Holds Steady at 3.4% for Fourth…",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmxYTl90OFVvYVVyaHFhcmhEcFQ1X25qZ2d0QU9wZEZ5TFNVakhRaGdoZ05rVk5QS3NMdktZcVZSSEVpSDhVTTdFVVJZeGFraFRYVjNvbC1ZSkNkSjZ5SlNUc3dNdEdKNVBaVWVHRks0MnNGN2Iwa0pFUVktRlEtdEJrbFYyOUZNcUJZcjk1RFJNSVhwOUt0eGRPS3Qtd0JhU2xzT3NHeHVkUE0xQWxR?oc=5"
+      "desc": "Tennessee Unemployment Rate Falls to Two-Year Low of 3.4%",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTJvaDcxRW5aaGVwOWR5WEh6WVlWWFRKbUdwV2Z4MERMWkx4cEMwTC1pb1FmY1ktT2tOSFFTaUxYYjJmY2xWYzgyY0hINFRyQWxqYURsT1Q1VHpPTGVBNHc4bm9xYWVMYkkzOXlEQzVwb09Ib0s4dWpMZHp2eDJiN055UXZzUi1PMjM5bURMTEdnSTZHZlUyR09WTW9rTDJzLVFWZFByeDREdGpQRFpNM2kxcmx2ZFRqWGNKZHNnQy0?oc=5"
     }
   ],
   "country_profile": {
