@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T19:53:21.298024+09:00",
-  "generated_at_display": "2026-12-12 19:53 KST",
+  "generated_at": "2026-12-13T17:59:20.266795+09:00",
+  "generated_at_display": "2026-12-13 17:59 KST",
   "exchange_rate": {
     "current_rate": 1323.699951171875,
     "source": "Yahoo Finance",
@@ -38,16 +38,16 @@
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The Guardian",
-      "title": "Senate passes short-term spending bill to avert government shutdown – as it happened - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOWs0dGFKRzNfRGZEZkVRck5EMUFvSnByYlFYQjAxUmVIeUlLS0pLWTNPdUh6MEhKS09ESVVZV0Z3QUp4V2JWZzNBalJ4Y2Y2VGtwSWNYTmJXbVNvTm05N3ozbWlEN3NWQnhYVkVzT1RlZk45NVh3NGYzV1ZPWnRMQ2k5Z3ZrMnVmdk5zMnJDT0ViMFMxMDVRcHdGSndGVFctV1VubzQ3UXgzWnpjbUpKVGptTS0?oc=5"
+      "source": "The New York Times",
+      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3NwRjdjOVlzOG5Cb3ZudE1aTzNVMVpmcHdTSXdXclNFVDZKX3ZDcHNXeGdzRG1zemJ3TWp6bmhsTGFJSmZKaG11S1ZVWGgwWDB4TzZEN18tVmpwcklhNzI1VTVFTWtDX2xlTGxsYXFydE1QRjJtQ2Q2UWhYcmowbEl1RjhIbFJKN1p2VGtDWnRpQ2Zoel9jSms2YmpjQkVyOFhwV2R5aUdZOVROWUMwREgtSThUUDVKckFpMXBXVTRDUQ?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "BBC",
-      "title": "US inflation steady at 3.7% - here's what is happening with prices - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94cm1GbWVRWGF6Si04Sjk1aS0wRjBZYWZLbHZKbFNQTjBGRXN0S2pmZExNN2wzdEhQdmRUWlZTT19JQkdLbER4aFA2TEhBTFJqRGNLWkdYbEdIdTg?oc=5"
+      "source": "NerdWallet",
+      "title": "U.S. Inflation Rate Is 3.7%: Why It Matters - NerdWallet",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Za3phOE0tNW9aSnJBY1BuMVVxTW43ZzhnUWVqUlE0cWxLNnktQjRiZC1nR0VwVnVHaDdxRUIwRGNjMDZuVW5CVFZPV1BtUjJhSlZYV3FnTUU0V2doMzRB?oc=5"
     },
     {
       "category": "ENVIRON",
