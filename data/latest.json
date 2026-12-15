@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T18:21:45.235292+09:00",
-  "generated_at_display": "2026-12-14 18:21 KST",
+  "generated_at": "2026-12-16T00:16:21.242531+09:00",
+  "generated_at_display": "2026-12-16 00:16 KST",
   "exchange_rate": {
-    "current_rate": 1326.3599853515625,
+    "current_rate": 1339.7900390625,
     "source": "Yahoo Finance",
-    "change_pct": 0.03,
+    "change_pct": 1.24,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1326.36
+      1339.79
     ]
   },
   "headlines": [
@@ -45,9 +45,9 @@
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "NerdWallet",
-      "title": "U.S. Inflation Rate Is 3.7%: Why It Matters - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Za3phOE0tNW9aSnJBY1BuMVVxTW43ZzhnUWVqUlE0cWxLNnktQjRiZC1nR0VwVnVHaDdxRUIwRGNjMDZuVW5CVFZPV1BtUjJhSlZYV3FnTUU0V2doMzRB?oc=5"
+      "source": "BBC",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94cm1GbWVRWGF6Si04Sjk1aS0wRjBZYWZLbHZKbFNQTjBGRXN0S2pmZExNN2wzdEhQdmRUWlZTT19JQkdLbER4aFA2TEhBTFJqRGNLWkdYbEdIdTg?oc=5"
     },
     {
       "category": "ENVIRON",
