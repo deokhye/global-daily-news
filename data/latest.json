@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T00:16:21.242531+09:00",
-  "generated_at_display": "2026-12-16 00:16 KST",
+  "generated_at": "2026-12-16T18:26:19.612222+09:00",
+  "generated_at_display": "2026-12-16 18:26 KST",
   "exchange_rate": {
-    "current_rate": 1339.7900390625,
+    "current_rate": 1359.1800537109375,
     "source": "Yahoo Finance",
-    "change_pct": 1.24,
+    "change_pct": 2.72,
     "history_labels": [
       "1월",
       "2월",
@@ -31,16 +31,16 @@
       1350.5,
       1324.52,
       1331.47,
-      1339.79
+      1359.18
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The New York Times",
-      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ3NwRjdjOVlzOG5Cb3ZudE1aTzNVMVpmcHdTSXdXclNFVDZKX3ZDcHNXeGdzRG1zemJ3TWp6bmhsTGFJSmZKaG11S1ZVWGgwWDB4TzZEN18tVmpwcklhNzI1VTVFTWtDX2xlTGxsYXFydE1QRjJtQ2Q2UWhYcmowbEl1RjhIbFJKN1p2VGtDWnRpQ2Zoel9jSms2YmpjQkVyOFhwV2R5aUdZOVROWUMwREgtSThUUDVKckFpMXBXVTRDUQ?oc=5"
+      "source": "The Times",
+      "title": "UK ambassador: Trump’s ‘friendship’ with Putin is blocking peace in Ukraine - The Times",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0RwMzBjN05aR3lUOFZfdkJLa1RFSmNYUl9POHJDUWlpWU5NZ3pOaFlLN0c0ekN2ZFFNbW9RbklKZG5yU2dPT29oNGlLaGV3bmtLVDZ1bTE1MklWLVVVMEYtaWZGQ3BiYkZVbEk4c3ViVlhFX3pkUE51Q2tSVTZmajhDc1A3SWxIRnJMdkQ5elVpa0NjaVE?oc=5"
     },
     {
       "category": "ECONOMY",
@@ -52,9 +52,9 @@
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Holland & Knight",
-      "title": "5 Things to Know About Environmental Policy After the Midterms - Holland & Knight",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRkNoNEdjQ3Z3NjhsODZrVDdXZWNlakxJdG9DMmhaOFJYRmdxZTdMT21RemVfZzBoY0p3aFV1ZjJlbjlGS2tpVE1PZzhTUUY1LTFPMzBnT0otUjR0Wlh6cVk4QmZBeTJRcmNpT21Fay1HNVd3bXQ3T2xSZ002aF9YTXVEaVRvdk9tOFdtUDhJdzN6Z1NkM0pWbTVmaGdkNmlKb0lCd3FiY1NFaHQ0VmlvU3lKREMwYUh5?oc=5"
+      "source": "The Guardian",
+      "title": "US environment agency shutting down key tool to fight climate crisis and pollution - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTdaLUJkaFFSb1hMQXdQV1NtOW1LOWdqeUN2WFRMdWd3aC1rTDRfNTg4czVSTWt5OGJUMDk5WjZvMHJlMTYtYllPUE1Vc1EwTVZiaHRSSEJPOWNqV2FBaXZiWklyWlZTeHRXektDQnBUMlp4Z1ZqSXUzbTQxcmd5UzZBYmFDTEVuNS1xSUhzc0NFQUZlYWxJ?oc=5"
     }
   ],
   "hr_trends": [
