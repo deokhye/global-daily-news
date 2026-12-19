@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T09:06:38.012148+09:00",
-  "generated_at_display": "2026-12-19 09:06 KST",
+  "generated_at": "2026-12-20T08:44:02.562244+09:00",
+  "generated_at_display": "2026-12-20 08:44 KST",
   "exchange_rate": {
-    "current_rate": 1338.800048828125,
+    "current_rate": 1347.0,
     "source": "Yahoo Finance",
-    "change_pct": -1.06,
+    "change_pct": 0.61,
     "history_labels": [
       "1월",
       "2월",
@@ -31,16 +31,16 @@
       1350.5,
       1324.52,
       1331.47,
-      1344.02
+      1347.0
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The Washington Post",
-      "title": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdW11VXAtYUp0eE5ZU2hUOE9icFMyS2ZCVmsxN0ZIdzMxV2doWlFxR1h3TldUa0JwekxYTVZWQjFEaDlFTU9ZYXNEU3RFeDBjRlNENkxOQ2Z5b1hYQ1I5U3cyT2FMVk1vX1FhWWdSVlR0LTVJYTNNMUN3ZXFhdlE3bkxuQlo0WVhHQlYxdTNFcUFZcDMtM3J1amI3WjZINFdONlFFYjJnUGxUZDBYaHpvekZIVVpsdmVPV3NTZkgwNA?oc=5"
+      "source": "The New York Times",
+      "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3IzcXgwRXMyS2ozSVRBNXJOZzE0SWZVeEhKcnBNQ3Jtekk3d1JPUWRHSUpkUjhvSC03aTNrUmZVWW1Jbm5fRG5vV0w1ajBQV1ZkdG1IaVFGLVhld3ZTUnZzY3VfS2lmblh5djhDNk1Td0VWdkNBT2djU2pFRmZBd2ozRXU2enQ0UWVrZXRiejlxNEhNUUF5cVhnLTViQQ?oc=5"
     },
     {
       "category": "ECONOMY",
@@ -52,9 +52,9 @@
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "NRDC",
-      "title": "White House Watch: Tracking Attacks on Our Environment & Health - NRDC",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXRXT1ZGdUF0S2NRNkhWR0cyRjBreExxaWtDMDdvUEZ6RTdSUTBwaTRyQWxaTVVMTTlUaS1nREJvMlVGM2RsX1d3U19nT3h0MG8xeDZlVUR5ZWZPYlVGeWpQRjZKVU54Sm96MjZ3MGFXYk00ZC1vZUk3WmVSS3FkTVpkM2RJRE0zQ1BaYVNiVDZUUQ?oc=5"
+      "source": "Legal 500",
+      "title": "Red States Move To Penalize Companies That Consider Climate Change When Making Investments - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLW5LSUlfR0R6M2I4VWZlX1IyXzRIZU9QQlFINnIzS2hJUHJ3U3FhNkFDZXhUOWZ4NWtCMlc2bXFwSGJHbW5RRjNuRks5aWNYOEYwc0VyZFFvcERYQTAxV3Z0NDlxcXpQYnQwNy0wUThCQ0tmZ0N2Ym40YnRrWEx2WUJZdzRSd0tZWDZzQjBrOHFfS19rY2pHY2dHc0Z5ZjB3UlFNVjl6bUExeTJKcHUtMmRCYTl1QmJWV2kzMTJTYnNxcXB3Q21PUHgweml3Y3J3WHNQa0hkdWdkR2JwV0E2LXlvVmNyMkZDTUE?oc=5"
     }
   ],
   "hr_trends": [
