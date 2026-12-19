@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T09:12:43.747649+09:00",
-  "generated_at_display": "2026-12-18 09:12 KST",
+  "generated_at": "2026-12-19T09:06:38.012148+09:00",
+  "generated_at_display": "2026-12-19 09:06 KST",
   "exchange_rate": {
-    "current_rate": 1336.0799560546875,
+    "current_rate": 1338.800048828125,
     "source": "Yahoo Finance",
-    "change_pct": -1.27,
+    "change_pct": -1.06,
     "history_labels": [
       "1월",
       "2월",
@@ -31,16 +31,16 @@
       1350.5,
       1324.52,
       1331.47,
-      1336.08
+      1344.02
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "Toda Peace Institute",
-      "title": "The Democratic Victory in the 2026 Congressional Elections: Implications for the Future of United States Politics - Toda Peace Institute",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFVzekQtWTljWGhqWDBrU0VYZThyLUpqak94cXEyQmFROXlXaS1JcUYtMGhwaERzaFM3OTFPSFRvVmdJc3pIdmhjZkVOdi1XMnZVYkhSaTAySkNVanZtNG91UEQwUFRxQ2NIdGhlWEVVNzdZeHJubnlYcXh4VnRfMjd6TlViUzNtanhUckVDZ09ZdVZzVnR2OEdDX0RJUm9uc3RaTTYySV9nMXJ6Vlgwb2FpbU5vOTc3TUhiTmZ4RjY4MHBXYU15enVDVW5uYi1qRTJlOEtzVTFHUEhZWVYw?oc=5"
+      "source": "The Washington Post",
+      "title": "Congress overriding Trump’s Epstein veto is rare moment in modern U.S. politics - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdW11VXAtYUp0eE5ZU2hUOE9icFMyS2ZCVmsxN0ZIdzMxV2doWlFxR1h3TldUa0JwekxYTVZWQjFEaDlFTU9ZYXNEU3RFeDBjRlNENkxOQ2Z5b1hYQ1I5U3cyT2FMVk1vX1FhWWdSVlR0LTVJYTNNMUN3ZXFhdlE3bkxuQlo0WVhHQlYxdTNFcUFZcDMtM3J1amI3WjZINFdONlFFYjJnUGxUZDBYaHpvekZIVVpsdmVPV3NTZkgwNA?oc=5"
     },
     {
       "category": "ECONOMY",
