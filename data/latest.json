@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T08:44:02.562244+09:00",
-  "generated_at_display": "2026-12-20 08:44 KST",
+  "generated_at": "2026-12-21T09:13:13.691162+09:00",
+  "generated_at_display": "2026-12-21 09:13 KST",
   "exchange_rate": {
-    "current_rate": 1347.0,
+    "current_rate": 1342.780029296875,
     "source": "Yahoo Finance",
-    "change_pct": 0.61,
+    "change_pct": 0.3,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1347.0
+      1342.78
     ]
   },
   "headlines": [
@@ -39,8 +39,8 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The New York Times",
-      "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3IzcXgwRXMyS2ozSVRBNXJOZzE0SWZVeEhKcnBNQ3Jtekk3d1JPUWRHSUpkUjhvSC03aTNrUmZVWW1Jbm5fRG5vV0w1ajBQV1ZkdG1IaVFGLVhld3ZTUnZzY3VfS2lmblh5djhDNk1Td0VWdkNBT2djU2pFRmZBd2ozRXU2enQ0UWVrZXRiejlxNEhNUUF5cVhnLTViQQ?oc=5"
+      "title": "Opinion | Trump’s Way of Doing Things Is Over - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRndzLVZwUUVNcG9saWlCTXRod0NSS0RRM25OZEp2eG1rU1BYUS1nSFJfYjJDVDlZVE4ycHhjS1N4YXlOUUFyVl9QZm1xLTYzMllqbVpmMVV2TlJmOW5FbnBJNDRyTi1YMFJPSDFrZGN3bENFczJTUzZpX01rbVJzTFY4VmI5WG8?oc=5"
     },
     {
       "category": "ECONOMY",
