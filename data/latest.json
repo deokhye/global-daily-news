@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T09:13:13.691162+09:00",
-  "generated_at_display": "2026-12-21 09:13 KST",
+  "generated_at": "2026-12-22T11:33:23.667815+09:00",
+  "generated_at_display": "2026-12-22 11:33 KST",
   "exchange_rate": {
-    "current_rate": 1342.780029296875,
+    "current_rate": 1337.8199462890625,
     "source": "Yahoo Finance",
-    "change_pct": 0.3,
+    "change_pct": -0.34,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1342.78
+      1337.82
     ]
   },
   "headlines": [
@@ -39,22 +39,22 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The New York Times",
-      "title": "Opinion | Trump’s Way of Doing Things Is Over - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRndzLVZwUUVNcG9saWlCTXRod0NSS0RRM25OZEp2eG1rU1BYUS1nSFJfYjJDVDlZVE4ycHhjS1N4YXlOUUFyVl9QZm1xLTYzMllqbVpmMVV2TlJmOW5FbnBJNDRyTi1YMFJPSDFrZGN3bENFczJTUzZpX01rbVJzTFY4VmI5WG8?oc=5"
+      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldHdzFKUHV4QWtTcE92Nl9fZnRYeVB0bkpKWUxYa3NBeXY4NkcxZDdqREw5bldNQUltXzFwbU45ZEdRdVZ1bHpDbHhRUFVsWUs0T2phMnlxT0ZfckMwSFFja2N1amRRMUJ0SGh0RXRCUWVjcGlaMUthRzlWalhNNEZuSS16V3h6NXc?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "NerdWallet",
-      "title": "U.S. Inflation Rate Is 3.7%: Why It Matters - NerdWallet",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Za3phOE0tNW9aSnJBY1BuMVVxTW43ZzhnUWVqUlE0cWxLNnktQjRiZC1nR0VwVnVHaDdxRUIwRGNjMDZuVW5CVFZPV1BtUjJhSlZYV3FnTUU0V2doMzRB?oc=5"
+      "source": "The Real Economy Blog",
+      "title": "Market Minute: Why is the public so dour on the economy? Look at real wages. - The Real Economy Blog",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWJKSE83T1djWUs1Q25mQ2NyLXhqalVaWXZEY2V3Q05MM3hJZmhrWVkyQnhDTDhseURuSktoSnB2YVd6V2c3c2EtbEZ0enVrVHVQVDFpbEoyczRjRm1KYnBlMERCWWUtd3U3UVZYemxoQzQ3NTFyOXZwd2NPQ2U1THFJa1BVYmU1REpoVVlqOFlKZ1AzRGVVNw?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Legal 500",
-      "title": "Red States Move To Penalize Companies That Consider Climate Change When Making Investments - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLW5LSUlfR0R6M2I4VWZlX1IyXzRIZU9QQlFINnIzS2hJUHJ3U3FhNkFDZXhUOWZ4NWtCMlc2bXFwSGJHbW5RRjNuRks5aWNYOEYwc0VyZFFvcERYQTAxV3Z0NDlxcXpQYnQwNy0wUThCQ0tmZ0N2Ym40YnRrWEx2WUJZdzRSd0tZWDZzQjBrOHFfS19rY2pHY2dHc0Z5ZjB3UlFNVjl6bUExeTJKcHUtMmRCYTl1QmJWV2kzMTJTYnNxcXB3Q21PUHgweml3Y3J3WHNQa0hkdWdkR2JwV0E2LXlvVmNyMkZDTUE?oc=5"
+      "source": "Grist",
+      "title": "The EPA is shutting down a key tool to fight climate change and pollution - Grist",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3NLNE53NF91elBsNjFuLS0yTUs5Xy12T2RtWG9NMzU2M2l1cHRfRUg1U1dMY0R3TzVfRi13QlZPUi1OR09lRnc3QmRybzRNc3VUU0xNcm9GUGZtblNKaFVBdDNULUU0SHYtT2NrNkx5dkFGd1FVR2Vlazl6SzVYMjJKQjh1RE01WWFMaWxPOEc0U1pnNTgyUlZBUjktMTZXQ1l6dGRONlJoTEE?oc=5"
     }
   ],
   "hr_trends": [
