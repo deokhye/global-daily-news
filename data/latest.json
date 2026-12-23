@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T11:33:23.667815+09:00",
-  "generated_at_display": "2026-12-22 11:33 KST",
+  "generated_at": "2026-12-23T10:03:03.837206+09:00",
+  "generated_at_display": "2026-12-23 10:03 KST",
   "exchange_rate": {
-    "current_rate": 1337.8199462890625,
+    "current_rate": 1335.27001953125,
     "source": "Yahoo Finance",
-    "change_pct": -0.34,
+    "change_pct": 0.28,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1337.82
+      1335.27
     ]
   },
   "headlines": [
@@ -39,15 +39,15 @@
       "category": "POLITICS",
       "color": "blue",
       "source": "The New York Times",
-      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORldHdzFKUHV4QWtTcE92Nl9fZnRYeVB0bkpKWUxYa3NBeXY4NkcxZDdqREw5bldNQUltXzFwbU45ZEdRdVZ1bHpDbHhRUFVsWUs0T2phMnlxT0ZfckMwSFFja2N1amRRMUJ0SGh0RXRCUWVjcGlaMUthRzlWalhNNEZuSS16V3h6NXc?oc=5"
+      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "The Real Economy Blog",
-      "title": "Market Minute: Why is the public so dour on the economy? Look at real wages. - The Real Economy Blog",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWJKSE83T1djWUs1Q25mQ2NyLXhqalVaWXZEY2V3Q05MM3hJZmhrWVkyQnhDTDhseURuSktoSnB2YVd6V2c3c2EtbEZ0enVrVHVQVDFpbEoyczRjRm1KYnBlMERCWWUtd3U3UVZYemxoQzQ3NTFyOXZwd2NPQ2U1THFJa1BVYmU1REpoVVlqOFlKZ1AzRGVVNw?oc=5"
+      "source": "Reuters",
+      "title": "Dollar slips ahead of PCE inflation data - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5"
     },
     {
       "category": "ENVIRON",
