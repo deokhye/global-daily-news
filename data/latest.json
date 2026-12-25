@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T10:10:37.237440+09:00",
-  "generated_at_display": "2026-12-24 10:10 KST",
+  "generated_at": "2026-12-25T10:05:07.195365+09:00",
+  "generated_at_display": "2026-12-25 10:05 KST",
   "exchange_rate": {
-    "current_rate": 1336.489990234375,
+    "current_rate": 1332.989990234375,
     "source": "Yahoo Finance",
-    "change_pct": 0.01,
+    "change_pct": -0.24,
     "history_labels": [
       "1월",
       "2월",
@@ -31,30 +31,30 @@
       1350.5,
       1324.52,
       1331.47,
-      1336.49
+      1332.99
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The Guardian",
-      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGVJTjFOaFlyLUpuX3JKSU1uTExpR0RkYVk5dmNDd2N4Ump5Q3RDN1NIeGFMZHhZOG04X2hMc0o1bG44ZzFvYjc4Q0ZpbUQtQmRGczR3MkI1U2ttZTJYZ3RWZlIxWHNGM0VPaHA2VzZVc09UQjctc08zNGpXWGNKajBfOWpoRlJXZXpxOUtvcUhOWHpSZGRpckh5dG5pb3FqVWRDMEhtZl9wOGM1OEo5U1ZDZWRBODg2QVpnNWVvV00zczYzWjNz?oc=5"
+      "source": "DW.com",
+      "title": "'Religious left' a growing force in US politics - DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakw5cmduaFU2czNwNkRzM1BqaWtEQkp3R1BoeUpYaGJMTFBZeldhRVdJQXJENGlnUi1Tal81SGdnbUVjVDE0N2dSNlFSRW5rby0xMmc0ZlNIWkVwYVpnTEotTV9pTkd2SmptS2xMOVlXSHBqWVJ2ZzhLdGdoczJrUTJZZk5OYk9UWEE?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "U.S. Congress Joint Economic Committee | (.gov)",
-      "title": "Q3 GDP Strong, November Inflation Up, Disposable Income Increased - U.S. Congress Joint Economic Committee | (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHdqbjY1VTdXREJxUlFjY0U0VjFsMU84TTZ4WG5PUU52a3JFOUNmYmRrN3d0LTh4R0R0WTkzLWtIS1h1QWN6ZTBQV3JlTWRzYzhPc2xpUEhhM1RFZEFoZXhiZXpvOUZIalRMV0ZTaVJxcWQ3M0hvcUphbmFYcWR5dkpxejZ2cjd4VjUzU0RKSmkxVzkwejJQQWltUnA0NkNUTTcw?oc=5"
+      "source": "The Conference Board",
+      "title": "US Consumer Confidence - The Conference Board",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55NEtKdEpyWFB2eWJwRlBkWGlkZFlMdXA3MENDbkRqLXJwa1RBNC1DZVMyajMxWXlab0VYbWFyT0Mzc3p2UHlOOU1jVG5DZkNkeFNxcnRBZHdub1dpa0hiNWNpRTZkLXhNcHdVNw?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Legal 500",
-      "title": "Red States Move To Penalize Companies That Consider Climate Change When Making Investments - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLW5LSUlfR0R6M2I4VWZlX1IyXzRIZU9QQlFINnIzS2hJUHJ3U3FhNkFDZXhUOWZ4NWtCMlc2bXFwSGJHbW5RRjNuRks5aWNYOEYwc0VyZFFvcERYQTAxV3Z0NDlxcXpQYnQwNy0wUThCQ0tmZ0N2Ym40YnRrWEx2WUJZdzRSd0tZWDZzQjBrOHFfS19rY2pHY2dHc0Z5ZjB3UlFNVjl6bUExeTJKcHUtMmRCYTl1QmJWV2kzMTJTYnNxcXB3Q21PUHgweml3Y3J3WHNQa0hkdWdkR2JwV0E2LXlvVmNyMkZDTUE?oc=5"
+      "source": "Grist",
+      "title": "The EPA is shutting down a key tool to fight climate change and pollution - Grist",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3NLNE53NF91elBsNjFuLS0yTUs5Xy12T2RtWG9NMzU2M2l1cHRfRUg1U1dMY0R3TzVfRi13QlZPUi1OR09lRnc3QmRybzRNc3VUU0xNcm9GUGZtblNKaFVBdDNULUU0SHYtT2NrNkx5dkFGd1FVR2Vlazl6SzVYMjJKQjh1RE01WWFMaWxPOEc0U1pnNTgyUlZBUjktMTZXQ1l6dGRONlJoTEE?oc=5"
     }
   ],
   "hr_trends": [
