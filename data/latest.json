@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T09:55:32.403790+09:00",
-  "generated_at_display": "2026-12-26 09:55 KST",
+  "generated_at": "2026-12-27T09:22:53.687696+09:00",
+  "generated_at_display": "2026-12-27 09:22 KST",
   "exchange_rate": {
-    "current_rate": 1332.78,
+    "current_rate": 1332.780029296875,
     "source": "Yahoo Finance",
-    "change_pct": -0.27,
+    "change_pct": -0.26,
     "history_labels": [
       "1월",
       "2월",
@@ -38,9 +38,9 @@
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The New York Times",
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5"
+      "source": "PBS",
+      "title": "Incoming Democrats — Muslims, Sikhs, Jains and more — raise religious diversity at all levels U.S. politics - PBS",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWV1c2FSZEo3ZXBqM01JQ2lXU0sydVNDRXktZjZsYWFsT1lsSDZob241bzQzQ1ZvWG5TOXBMMEV1MnVqM2tuTHE0eHdxdUx1VWtLRmRYYWxKTFkzbjdrUXFhYTRTVFJJdU42dFNid2Zld3NoQ2FTbXdDUnEtb3BOV2h6aThHWERXZHJlWDlueUZLRVhUMVBYSllSR0ZUTnBULVJELU91R1AybmVjU0cyWFVsYkctS1M0LXVKYTZ0UUJmY0V5VzVEUFo5TE0wanl2VC1CSw?oc=5"
     },
     {
       "category": "ECONOMY",
