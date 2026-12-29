@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T09:36:07.538770+09:00",
-  "generated_at_display": "2026-12-28 09:36 KST",
+  "generated_at": "2026-12-29T12:29:00.576574+09:00",
+  "generated_at_display": "2026-12-29 12:29 KST",
   "exchange_rate": {
-    "current_rate": 1335.3800048828125,
+    "current_rate": 1335.0799560546875,
     "source": "Yahoo Finance",
-    "change_pct": -0.07,
+    "change_pct": 0.14,
     "history_labels": [
       "1월",
       "2월",
@@ -31,30 +31,30 @@
       1350.5,
       1324.52,
       1331.47,
-      1335.38
+      1335.08
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "WSJ",
-      "title": "Opinion | Independents Deserve a Voice in U.S. Politics - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUZWWUNoMFR4V3JFM1hZSk1nWGFNb1NlR09jVmJNVXlJLVhIdE5EZkktS2ZtSU9qMnNJX2o0OU0wa3ZXSnEyUTY0OHBYdFY1LTBiNm1Xb08tVkdtN1VMNnVHWUJncmpxdFdmYnFnLUZEZ21IMW5HSUEzZ3FqOVA4SEE3cGktcE5S?oc=5"
+      "source": "The New York Times",
+      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSGNSbXJMaXlkb1Qzay1wQ1I0aXVOZUhyVldfdk15dGJkQklQb3F2bzZ1OFo3dmR4STg0aUV2ZVI3R3dqbnNDdk5EOXVBNEpQN0FFWm9hcGFXem1sbGdtenpMaDJzYlZxWFVSSnFsaDhZNHRzaHE3RTU5S3k?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "Al Jazeera",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdOTmxDYl9qelFMMmtqRlNtSXlzQW8wVlNQTER2TlA2X1pTU2xnMXZhaHVYQmFYQzROVXBEVWoxQkFPbU9Vb0lPSGI4Q1gzd21zclMxcGZReDZTR1hPZnFBU2NweUN6SzhDTk1nRUZLLVYyc2JRWkxZWnVCNWJhQ21XcVFFQmVlRmpHMzVZVURmUF9FamZGblJVRHJwQW5ERWJ4N3pZRlBwQnPSAbABQVVfeXFMUElsWWFHOWpqX2g0UGhRWkk4czk4US1oYjZVaU5rWGFWa0dmcXNrVktCS2xNaVFoeE90ZXo0bEx0WmdTdGkxMURHVS11cjFLbXUzeUVwY3dYSFVPNEdzRllJMW1Xa05kd1BzQk84ODJtVFBKVzBUTnFOOE51UmFZdFVYblZfLU1yUFVzaWlpMjJaRjdnMENIVXV2LThrYWRjb09jMV9ldW1GM1FaMnplUVM?oc=5"
+      "source": "NPR",
+      "title": "A look at the U.S. economy in 2026 - NPR",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdVhUVjYtWVozQy13dUZlTEp1NUJoanplU0IxLWktaUxNUFBNOW5obnFHTTMtTl9qcU1YVDVCQmN5bTFEQ1RIZEd3SGZYbnRsNEJxajlCb2plUEZRYmNJQTdHRWJCUENSRllFOTNteERTTFlQZ1h1Q2V0eHdYRk4tZGpYMlc?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Legal 500",
-      "title": "Climate Change Viewed As A Major Problem In NJ According To A Recent Stockton University Poll - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNakxrZ1BKWUJHLXRGVjJOYmF3VzEyX1N1bEpFTWpqN3NtWTJRbFdKZGZfd2ZKalp2U1A1WVBDeHBEMU4yeEZUOW9acGQxaVNwQ084WmlkVnZzdGthQ01aZ3dZU19hbGY1TlZucDhQMmRubDVmNzR3aWtwUEh0dUlPeEZYR202WGFXQ0FnQ0dXQzBoYmpsTkJobHVzSEp3NlNxc3BYQWNLaldDSlNZaHA0MXpFUHVsMExGdDJDZGo1SEQwQkdiS0FqRkc0amxOMG5TSU5qWW55LUc0aG1yWnltRXlhYzZmc1ZuQXliRzl3?oc=5"
+      "source": "PBS",
+      "title": "2026 in environment and climate - PBS",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94elhsZ21DbGZfYkpHQ01Lb2lTUTU2UkRkSnZmUDBxOUpXMDRUNnBkWXp6eUhBT25yRlBEN1dhMVY5eHFqS2xfTnVkc2xrcGtBUlRkRUVBNTE2MVd5cGZsSTJlZC1Pdl9PZ1BpWjJ6Qzh2X1BHTzZN?oc=5"
     }
   ],
   "hr_trends": [
