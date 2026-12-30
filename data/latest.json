@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T12:29:00.576574+09:00",
-  "generated_at_display": "2026-12-29 12:29 KST",
+  "generated_at": "2026-12-30T10:46:14.922932+09:00",
+  "generated_at_display": "2026-12-30 10:46 KST",
   "exchange_rate": {
-    "current_rate": 1335.0799560546875,
+    "current_rate": 1336.3800048828125,
     "source": "Yahoo Finance",
-    "change_pct": 0.14,
+    "change_pct": -0.06,
     "history_labels": [
       "1월",
       "2월",
@@ -31,7 +31,7 @@
       1350.5,
       1324.52,
       1331.47,
-      1335.08
+      1336.3
     ]
   },
   "headlines": [
@@ -45,9 +45,9 @@
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "NPR",
-      "title": "A look at the U.S. economy in 2026 - NPR",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdVhUVjYtWVozQy13dUZlTEp1NUJoanplU0IxLWktaUxNUFBNOW5obnFHTTMtTl9qcU1YVDVCQmN5bTFEQ1RIZEd3SGZYbnRsNEJxajlCb2plUEZRYmNJQTdHRWJCUENSRllFOTNteERTTFlQZ1h1Q2V0eHdYRk4tZGpYMlc?oc=5"
+      "source": "Deseret News",
+      "title": "The 2026 U.S. economy is a tale of haves and have-nots - Deseret News",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcUZpelI3T1pORGg1TmRPU1ZONlhjLWxUYzMzdnNBQ2NCM1B4bzgyQ0IxZXZlYkg0d3l2UDJfRS1QMkg3NDNxbVBQWHBMM3pXcTZQelcxYTdhYXFIUjgwamNSMjNGVDRIczdRX2NiWGY0RGl3UEFteG53UVlYZjJPMFJsRXFlOXdYU0R6bGlrTkZ6bGVwVlllOG05eUtVV09hUUVEb0tqWjlDQVFiSUFaNzZEYTFxWGp3ZGZhUG1oNmJRWWEwWXQ0T3Z1VWRBVURDTTZRdDVtLXhkUQ?oc=5"
     },
     {
       "category": "ENVIRON",
