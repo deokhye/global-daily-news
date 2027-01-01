@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T10:30:10.463765+09:00",
-  "generated_at_display": "2026-12-31 10:30 KST",
+  "generated_at": "2027-01-01T10:47:41.106860+09:00",
+  "generated_at_display": "2027-01-01 10:47 KST",
   "exchange_rate": {
-    "current_rate": 1331.4300537109375,
+    "current_rate": 1330.31,
     "source": "Yahoo Finance",
-    "change_pct": 0.07,
+    "change_pct": -0.02,
     "history_labels": [
       "1월",
       "2월",
@@ -31,30 +31,30 @@
       1350.5,
       1324.52,
       1331.47,
-      1331.43
+      1330.55
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "The New York Times",
-      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSGNSbXJMaXlkb1Qzay1wQ1I0aXVOZUhyVldfdk15dGJkQklQb3F2bzZ1OFo3dmR4STg0aUV2ZVI3R3dqbnNDdk5EOXVBNEpQN0FFWm9hcGFXem1sbGdtenpMaDJzYlZxWFVSSnFsaDhZNHRzaHE3RTU5S3k?oc=5"
+      "source": "Politico",
+      "title": "17 Predictions for American Politics in 2027 - Politico",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2VZOExMT1pZYjBnYzREMUpsYWRyQ3Rpakc2Wk1vOU40dHlranlrV2Z1T3MzQUYteXk2ZzhqNy1QdTRBV0NRZ2RtZVNmYUZ6TE5MYk5SRXM5QmRvMnVGQXhmbXBQQTJDRTVnU2JCVTlIRC1Vb01EUVRxb3d0LWFmSy1rM2x1VWNHN0pIYjdXSnBJM2VQTk81Zg?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "The Guardian",
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWFFb3J4UEs3VDRjVGxzVXJyWmR3czJxWVo1NlFKamhkSVRSbmptREhVV2Nka2ktdlEtUG5HMjFLcnc4dXR4bV9McmJWY3dFTW53SzdsNkV4Y3VtemYzTERmVDhBcU12UEhuRmV6Tkt2eFhRektheVA1S1QyZ0NFVUZuOGU5TlprNWxSUmRMVVlyOGthQ2Mw?oc=5"
+      "source": "Bloomberg",
+      "title": "The US Economy Enters 2027 on Solid Footing But With New Risks - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalAtX2k4Q2Rmb1F0RDNiZ252TmlsZU5RUlBEbEp2VHl0N0hGMGl3NEx4d3JEU1EwVXY4MFdUWFMxXzlmWC1HeEJaeVQ1ODBjTVg5NmlxWkZVdUJUbkw3aGlyZHF2emZaTElSaThrcC1DQ1B4VFZBY01ia3ExMGVmQVdXYlNQcTktc2JJenpzUUtMajdudGNYdUZ1QTRuUElqMFE3dlRzbHRUYjRMZm1yOGZFZjAwUXR1?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "Legal 500",
-      "title": "Biden Administration Takes Early Action On Climate Change - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSDhuSlMtNTZ3YnF2Y1R5dWtMWm5iU1B4RXdkQlg1UUpUY1pqbG9ZOWkwdFdmdEk4MElhM3c0NVo5dlFVMGhzOG95RWlmWHJxajVBWHhrSXRfM01pUWQ1ZkhhMk8zMG9vem4yZV92R01QYUppcDdTOU01S1dCWWI2RFJ1UkFET1YtN3VkelFCS1V0d0xUUTJMNGZtYjdxMVU2bXJMR1BFZU50RzdTcERtemFqNHU4SGhWaDFvVG5R?oc=5"
+      "source": "PBS",
+      "title": "2026 in environment and climate - PBS",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94elhsZ21DbGZfYkpHQ01Lb2lTUTU2UkRkSnZmUDBxOUpXMDRUNnBkWXp6eUhBT25yRlBEN1dhMVY5eHFqS2xfTnVkc2xrcGtBUlRkRUVBNTE2MVd5cGZsSTJlZC1Pdl9PZ1BpWjJ6Qzh2X1BHTzZN?oc=5"
     }
   ],
   "hr_trends": [
