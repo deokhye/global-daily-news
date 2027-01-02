@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T10:47:41.106860+09:00",
-  "generated_at_display": "2027-01-01 10:47 KST",
+  "generated_at": "2027-01-02T10:49:43.418351+09:00",
+  "generated_at_display": "2027-01-02 10:49 KST",
   "exchange_rate": {
-    "current_rate": 1330.31,
+    "current_rate": 1326.8,
     "source": "Yahoo Finance",
-    "change_pct": -0.02,
+    "change_pct": -0.28,
     "history_labels": [
       "1월",
       "2월",
@@ -31,30 +31,30 @@
       1350.5,
       1324.52,
       1331.47,
-      1330.55
+      1333.61
     ]
   },
   "headlines": [
     {
       "category": "POLITICS",
       "color": "blue",
-      "source": "Politico",
-      "title": "17 Predictions for American Politics in 2027 - Politico",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2VZOExMT1pZYjBnYzREMUpsYWRyQ3Rpakc2Wk1vOU40dHlranlrV2Z1T3MzQUYteXk2ZzhqNy1QdTRBV0NRZ2RtZVNmYUZ6TE5MYk5SRXM5QmRvMnVGQXhmbXBQQTJDRTVnU2JCVTlIRC1Vb01EUVRxb3d0LWFmSy1rM2x1VWNHN0pIYjdXSnBJM2VQTk81Zg?oc=5"
+      "source": "Al Jazeera",
+      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanpJZEtqWG1vQThpTHVpeU90S3RPenNXRHo0YW5xMy1pTGV1VVBXOFdINE9keUtoeHRKSHNIVFNRcE1JcU1tbHlVZ1paLTlFeVdKcGhHQ0tuYlBqZUxXazk5aDNnRmw5cGUzZDNaNEJ4S185d2lRakE2OTlFZHhWZkFvZVJyUDl1OWt4VkdxWmY1aXF2SThKNHNkNDhQZGtCRWRSTjFKMGpTaGxTTVdnOVc5Z9IBuAFBVV95cUxOZEFOd3NsekxYQng4Z1FQeUk4SjlfT0pIMm81bkR6aWhmTndhbXZYXzRUVTdnVlhwM1dfbEFyM2hTZjRZUnFJTVFVMkZqUzhhQlFnd2w5NDBNelN6YWM4REVhUjhqX2F6V18zVGhCZDJsVFk1TURuVXdaZ0FwUUtKWTdOaUV3T0FrNWt4TXh0bVhLRHNwMzZrV0J5bmQ0OHFoSkUtSmxHTWdZQVBzREhLRllNVEJ5N2hU?oc=5"
     },
     {
       "category": "ECONOMY",
       "color": "green",
-      "source": "Bloomberg",
-      "title": "The US Economy Enters 2027 on Solid Footing But With New Risks - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalAtX2k4Q2Rmb1F0RDNiZ252TmlsZU5RUlBEbEp2VHl0N0hGMGl3NEx4d3JEU1EwVXY4MFdUWFMxXzlmWC1HeEJaeVQ1ODBjTVg5NmlxWkZVdUJUbkw3aGlyZHF2emZaTElSaThrcC1DQ1B4VFZBY01ia3ExMGVmQVdXYlNQcTktc2JJenpzUUtMajdudGNYdUZ1QTRuUElqMFE3dlRzbHRUYjRMZm1yOGZFZjAwUXR1?oc=5"
+      "source": "The Guardian",
+      "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQy0xNWxvU2F6dVJDazJmWmI4b1FyYjM5U215SmhWVG5LTDdPLUk3a0VNZ2J0VkhJSTNNenhyc2o1b21FRDduOS01SkhsbTVZbDRiSzNPSUtqUEZUM3JJQkZqWndpaXNuQ3BJMmxHdWhpYkxaajRjWlVMMEphbFE?oc=5"
     },
     {
       "category": "ENVIRON",
       "color": "orange",
-      "source": "PBS",
-      "title": "2026 in environment and climate - PBS",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94elhsZ21DbGZfYkpHQ01Lb2lTUTU2UkRkSnZmUDBxOUpXMDRUNnBkWXp6eUhBT25yRlBEN1dhMVY5eHFqS2xfTnVkc2xrcGtBUlRkRUVBNTE2MVd5cGZsSTJlZC1Pdl9PZ1BpWjJ6Qzh2X1BHTzZN?oc=5"
+      "source": "Legal 500",
+      "title": "IPCC Sixth Assessment Report Emphasizes Dangers Of Climate Change - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdGowc1loek9fN2FyMkVPNXlnOHdlMnJPa3ZBbVBzQWdXUV9KS2RIU0FjSTdfQlFOVFBVcTI3WXRpSVlEY1FYVU1XREVoakRPUGE1NDFvdUVselR6WTNXbFRva2sxdFVGRTRFZ1UzZE16N3NBMkR4U2IzdEVIY1ZNdHZpTXdnZ29JMV9yWE5Qc2JvV0ZpNFNmOXdaWDh0N0cyMGgxWE80bUh2YXZkSFBaWkdFUTJxWWh5OFZKSTZCTkpiOGUwVnJ4Vg?oc=5"
     }
   ],
   "hr_trends": [
